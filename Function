@@ -1,0 +1,19 @@
+def myfunc(x):
+    return x , x**2 , x**3
+rseult = myfunc(2)
+print(rseult)
+
+def my_func(x):
+    x += 8
+ 
+y = my_func(5)
+print(y)
+
+def func(name , age  , roll_no):
+    return name , age , roll_no
+name = input('Enter the name:')
+age = int(input('Enter the age:'))
+roll_no = int(input('Enter the roll_no:'))
+print('Student name:',name)
+print('Student age:',age)
+print('Student roll no:',roll_no)
