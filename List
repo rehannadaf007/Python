@@ -1,0 +1,36 @@
+#list concatenation
+l1 = [1 , 2]
+print(l1 , id(l1))
+l1 = l1+[3,4]
+print(l1 , id(l1))
+l1+=[5,6]
+print(l1 ,id(l1))
+l1.extend([7,8])
+print(l1)
+l1.append([9,0])
+print(l1)
+
+#list slicing
+number = [1,2,3]
+nums = number[1:2]
+print(nums)
+print(number[0:2])
+print(number[:3])
+print(number[0:])
+print(number[::2])
+print(number[::-1])
+
+
+#iteration and membership testing
+ip_list = ['192.168.01' , '192.168.02' , '10.01.01']
+for ip in ip_list:
+    print(f'connecting ip {ip}...')
+
+
+target_ip = '10.01.01'
+if target_ip in ip_list:
+    print(f'{target_ip} is in the list')    
+
+prefix = 192
+if prefix in ip_list:
+    print(f'prefix {prefix} is in the list')
